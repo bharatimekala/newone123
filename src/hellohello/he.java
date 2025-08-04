@@ -8,6 +8,8 @@ public class he {
 		// TODO Auto-generated method stub
 he o= new he();
 System.out.println("kjadkl"+o.s);
+
+System.out.println("kjadkl");
 	}
 
 }
