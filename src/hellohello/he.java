@@ -9,6 +9,14 @@ public class he {
 he o= new he();
 System.out.println("kjadkl"+o.s);
 
+
+
+
+System.out.println("kjajkasdhdkl");
+
+System.out.println("kjadkjdfhkl");
+
+System.out.println("kjjkasadkl");
 System.out.println("kjadkl");
 	}
 
